@@ -14,7 +14,7 @@
 </head>
 <body>
 <h1>Politique de confidentialité</h1>
-<p class="date">QG assistant — en vigueur le 19 décembre 2026</p>
+<p class="date">QG assistant — en vigueur le 28 décembre 2026</p>
 
 <h2>En bref</h2>
 <p>QG n'a ni compte, ni publicité, ni pistage. Le développeur n'exploite aucun serveur et ne reçoit aucune de tes
@@ -37,13 +37,53 @@ appareil photo. Tu peux couper chaque source dans Réglages &gt; Accès.</p>
 revendues. Elles ne quittent l'iPhone que si tu as choisi ton propre service IA et donné ton accord, et seulement
 pour répondre à ta question.</p>
 
+<h2>Tes boîtes mail</h2>
+<p>Seulement si tu en ajoutes une dans Réglages &gt; Connexions &gt; Mail. QG se connecte directement à ton fournisseur de
+mail, en connexion chiffrée. Le mot de passe reste dans le Trousseau de l'iPhone, même si la synchronisation iCloud est allumée. Il ne part que vers le
+serveur pour lequel tu l'as saisi et n'est jamais envoyé au service IA.
+Les mails que QG cherche ou lit pour te répondre sont envoyés au service IA que tu as choisi. Pour chaque boîte, tu
+décides si QG peut lire, ranger, créer des brouillons, mettre à la corbeille, envoyer ou ouvrir les pièces jointes. Retirer
+la boîte efface son mot de passe.</p>
+<p>Envoyer un mail : QG te montre le mail entier et ne l'envoie que si tu touches Envoyer. Il part directement chez ton
+fournisseur de mail, en connexion chiffrée. Le mot de passe d'envoi suit la même règle que l'autre.</p>
+<p>Pièces jointes : QG charge seulement celle que tu choisis. Si tu lui demandes ce qu'elle contient, son texte est envoyé au
+service IA que tu as choisi. La copie posée sur l'iPhone pour l'ouvrir est effacée quand tu fermes le mail.</p>
+<p>Trois options, éteintes au départ. Tri du matin : seulement quand tu le demandes, l'expéditeur, l'objet et la date des mails
+récents sont envoyés au service IA pour les classer. Du mail à l'action : QG prépare un événement, un rappel ou un contact ;
+rien n'est ajouté à l'iPhone avant que tu aies vérifié. Grand ménage : la liste reste sur l'iPhone, le service IA n'en
+reçoit que le nombre de mails et d'expéditeurs ; rien n'est déplacé sans ton accord, rien n'est effacé définitivement.</p>
+
+<h2>Tes dépenses</h2>
+<p>Les dépenses que tu dictes ou que QG lit sur un ticket (montant, date, marchand, catégorie, note) sont gardées dans un fichier
+sur ton iPhone. Elles ne sont pas synchronisées avec iCloud et n'apparaissent pas dans la recherche de l'iPhone.</p>
+<p>La photo d'un ticket est envoyée au service IA que tu as choisi, comme toute photo jointe ; ton iPhone relit ensuite le total et la
+date pour vérifier. QG ne garde pas de numéro de carte avec la dépense. Quand tu demandes à QG de noter, de corriger ou de compter tes
+dépenses, celles qui servent à répondre sont envoyées à ce service. Tu peux couper cet accès dans Réglages &gt; Accès, et corriger,
+supprimer ou exporter tes dépenses dans Réglages &gt; Dépenses.</p>
+
+<h2>Tes rendez-vous enregistrés</h2>
+<p>L'enregistrement commence seulement quand tu touches le bouton. Le son est transcrit sur ton iPhone, puis effacé, sauf si tu
+choisis de le garder. Le texte sert à écrire le compte rendu : il est envoyé au service IA que tu as choisi, ou traité sur
+l'iPhone avec Apple Intelligence. Préviens les personnes présentes avant d'enregistrer.</p>
+<h2>Tes abonnements</h2>
+<p>Les abonnements que tu suis (nom, montant, dates, de quoi rouvrir le mail) sont gardés dans un fichier sur ton iPhone. Ils ne
+sont pas synchronisés avec iCloud. Quand tu poses une question à leur sujet, ils sont envoyés au service IA que tu as choisi.</p>
 <h2>Ce qui reste sur l'iPhone</h2>
-<p>Conversations, mémoire (« retiens que… »), lieux enregistrés, widgets et journal des actions sont stockés sur
-ton iPhone. Les clés que tu saisis sont dans le Trousseau d'iOS. Supprimer l'app efface ces données ; iOS peut garder les clés du Trousseau : efface-les d'abord dans Réglages &gt; Cerveau &gt; Clé.</p>
+<p>Conversations, mémoire (« retiens que… »), lieux enregistrés, dépenses, widgets et journal des actions sont stockés sur
+ton iPhone. Les clés que tu saisis sont dans le Trousseau d'iOS. Si tu allumes la synchronisation iCloud (éteinte au départ), réglages, clés, mémoire, lieux et widgets sont aussi gardés dans ton Trousseau iCloud, chiffré par Apple ; nous n'y avons pas accès. Tu peux effacer cette copie dans Réglages &gt; Synchronisation iCloud. Supprimer l'app efface ces données ; iOS peut garder les clés du Trousseau : efface-les d'abord dans Réglages &gt; Cerveau &gt; Clé.</p>
 
 <h2>Services en ligne utilisés à ta demande</h2>
-<p>Météo : Open-Meteo. Taux de change : Frankfurter. Images d'illustration : Wikipédia. Recherche web : DuckDuckGo, ou le moteur SearXNG que tu
-règles. Pages web : le site demandé. Ces services reçoivent seulement la requête (lieu, mots cherchés), jamais ton
+<p><strong>Mémoire étendue</strong> (facultative, éteinte au départ) : si tu règles l'adresse et la clé de ton propre serveur de
+mémoire, QG lui envoie les souvenirs que tu autorises et les mots cherchés dans ta mémoire. Les autres agents reliés à ce
+serveur peuvent lire ces souvenirs. Tes conversations n'y sont pas envoyées.</p>
+<p><strong>Veille</strong> (facultative, éteinte au départ) : si tu règles l'adresse et la clé de ton propre service de veille, il
+surveille tes boîtes mail et réveille l'iPhone par une notification. QG lui envoie le jeton de notification de l'iPhone et ce que
+tu veux surveiller (colis, abonnements), jamais tes mots de passe ni tes mails. La notification passe par Apple avec un texte
+fixe, sans contenu de mail. QG relit ensuite le mail sur l'iPhone pour afficher de quoi il s'agit : pour cela, l'accès à la boîte
+surveillée est copié dans une partie du Trousseau réservée à ces notifications. Cette copie reste sur l'iPhone et est effacée dès que tu arrêtes la
+veille, retires la boîte ou masques les détails. Si tu ouvres un message de ton agent, il est chargé depuis ton service.</p>
+<p>Météo : Open-Meteo. Taux de change : Frankfurter. Images d'illustration : Wikipédia. Horaires des commerces : OpenStreetMap (Nominatim), avec ta position arrondie à environ 1 km. Recherche web : DuckDuckGo, ou le moteur SearXNG que tu
+règles. Adresse IP publique : Cloudflare. Pages web : le site demandé. Ces services reçoivent seulement la requête (lieu, mots cherchés), jamais ton
 identité.</p>
 
 <h2>Enfants</h2>
